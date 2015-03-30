@@ -1,10 +1,10 @@
 # Welcome to the DeOlhoNoENADE wiki!
 
-## Documento de folha de estilo e design:
+## Stylesheet and design document::
 
-Técnicas de Programação
-Grupo 4
-Documento de estilo e design
+Programming Techniques
+Group 4
+Stylesheet and design document
 
 1) Names:
 - All variables must have their names in english;
