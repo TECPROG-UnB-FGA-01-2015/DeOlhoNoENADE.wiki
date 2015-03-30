@@ -6,16 +6,16 @@ Técnicas de Programação
 Grupo 4
 Documento de estilo e design
 
-1) Nomes:
-- Todas as variáveis devem ter seus nomes em inglês;
-- Todas as branches, commits e issues devem ser escritos em inglês;
-- Os nomes de variáveis devem ser escritos na regra “mixedCase”, com nomes significativos:
+1) Names:
+- All variables must have their names in english;
+- All branches, commits and issues must be written in english;
+- The variable names must be written on “mixedCase” rule, with significant names:
   1. float thisIsAVariable;
-- Os nomes de funções devem ser escritos na regra “mixedCase”, com nomes significativos:
+- The function names must be written on “mixedCase” rule, with significant names:
   1. void methodOne;
-- Os nomes de classes devem seguir a regra CamelCase:
+- The class names must follow the CamelCase rule:
   1. class MyClass;
-- Os nomes de constantes devem ser com letras maiúsculas, separando as palavras por um ‘_’:
+- The constant names must be written with capital letters, separating the words with ‘_’:
   1. const int NUMBER_PEOPLE;
 
 
@@ -68,16 +68,35 @@ with University's Name, University's City and University's State*/
 - It shouldn't put a blank character after Parenthesis or double quotation mark:
   strWarning = (“Type Again:”);
 
-6) Quebra de linha:
-- Não deve haver uma quebra de linha extra entre a declaração de uma função e o início do código:
-  1.  if(quantityProduct == quantityStorage)
-      {
-        // ToDo
-      }
+6) Line break
 
-7) Comentários:
-- Toda função deve ter um bloco de comentário em inglês explicativo iniciando com ‘/*’ e finalizando com ‘*/’:
-  1. /* This function calculates the profit
-of the month in the sales department */
-- Todo bloco possui um comentário explicativo
-  2. // This sum calculates the amount of money
+    There should not be an extra line break between a function declaration and the begining of the code:
+    if(quantityProduct == quantityStorage) { // ToDo }
+
+    There should be an extra line break between programming blocks: for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)
+    {
+    // ToDo
+    }
+
+    for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1)
+    {
+    // ToDo
+    }
+    There should be a line break between the parameters of the builders:
+    public Client(String name,
+    String cpf,
+    String telephone,
+    String age,
+    Address address)
+    {
+    // Constructor
+    }
+
+7) Comments:
+
+    All function must have an explanatory comment block in english starting with ‘/’ and ending with ‘/’:
+        /* This function calculates the profit of the month in the sales department */
+
+    All block has an explanatory comment
+        // This sum calculates the amount of money
+
