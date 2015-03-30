@@ -32,7 +32,7 @@ Stylesheet and design document
   2.   void rankingEnade(int value) 
 
 
-4) Keys:
+4) Braces:
 - It must open the keys on the below line:
   1. Conditionals:
   if (valueTotal == valueMonth and valueMonth == valueDay)
