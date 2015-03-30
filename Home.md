@@ -1,6 +1,6 @@
 # Welcome to the DeOlhoNoENADE wiki!
 
-## Stylesheet and design document::
+## Stylesheet and design document:
 
 Programming Techniques
 Group 4
