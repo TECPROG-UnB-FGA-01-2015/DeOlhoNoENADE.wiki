@@ -50,24 +50,23 @@ Documento de estilo e design
     // To Do
   }
 
-
-5) Espaçamento:
-- Deve-se colocar um espaço em branco (' ') nos seguintes casos:
-  1. Condicionais (após o if e entre as variáveis):
+5) Spacing:
+- It must be put a blank (' ') on the following cases:
+  1. Conditionals (after if and between the variables):
 if (schoolBase > schoolCompare)
-  2. Funções (entre os parâmetros):
+  2. Functions (between the parameters):
 cleanFields (allFields, personEnterprise)
-  3. Ao utilizar o caractere ‘&’ para indicar passagem de parâmetro por referência, deve ser colocar o ‘&’ junto com o nome da variável:
+  3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
 void schoolDepartmentRanking (int &referenceVariable)
-   4. Comentário:
-  1. // This is important
-  2. /* This is a two-line
-block of comment*/
-   5. Operação matemática:
+   4. Comment:
+  1. // This method is responsible to calculate ENADE's grades
+  2. /* This method is responsible to show ENADE's grades
+with University's Name, University's City and University's State*/
+   5. Math Operations:
   1. (value * amount) / (quantityPeople + quantityEmployees)
-  2. (“O valor do mês é” + valueMonth);
-- Não deve-se colocar um espaço em branco após um parênteses ou aspas duplas:
-  strAviso = (“Digite novamente!”);
+  2. (“The month value is” + valueMonth);
+- It shouldn't put a blank character after Parenthesis or double quotation mark:
+  strWarning = (“Type Again:”);
 
 6) Quebra de linha:
 - Não deve haver uma quebra de linha extra entre a declaração de uma função e o início do código:
