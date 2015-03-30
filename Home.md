@@ -70,10 +70,10 @@ with University's Name, University's City and University's State*/
 
 6) Line break
 
-    There should not be an extra line break between a function declaration and the begining of the code:
+  There should not be an extra line break between a function declaration and the begining of the code:
     if(quantityProduct == quantityStorage) { // ToDo }
 
-    There should be an extra line break between programming blocks: for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)
+  There should be an extra line break between programming blocks: for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)
     {
     // ToDo
     }
