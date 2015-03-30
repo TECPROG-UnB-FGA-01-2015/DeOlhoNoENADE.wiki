@@ -20,31 +20,31 @@ Documento de estilo e design
 
 
 2) Strings:
-- Deve-se usar aspas duplas("") em vez de ('') em todos os casos possíveis:
+- It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
   1. str = "My new string with double quotes"
 
 
-3) Parênteses:
-- Deve-se utilizar em todos os seguintes casos:
-•	Condicionais:
+3) Parenthesis:
+- It must be used on the following cases:
+•	Conditionals:
 1.	if (valueTotal == valueMonth && valueMonth == valueDay)
-•	Funções:
+•	Functions:
   2.   void rankingEnade(int value) 
 
 
-4) Chaves:
-- Deve-se abrir as chaves na linha abaixo:
-  1. Condicionais:
+4) Keys:
+- It must open the keys on the below line:
+  1. Conditionals:
   if (valueTotal == valueMonth and valueMonth == valueDay)
   {
     // Do Something
   }
-  2. Em funções:
+  2. In Functions:
   type_of_function myFunction(type_of_argument argument)
   {
     // Do Something Else
   }
-  3. Em classes:
+  3. In Classes:
   class SchoolEnade
   {
     // To Do
