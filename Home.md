@@ -1,9 +1,55 @@
 # Welcome to the DeOlhoNoENADE wiki!
+## Group 4
 
-## Stylesheet and design document:
+### Class division during activities between group members
 
-Programming Techniques
-Group 4
+**Packages of classes:**
+
+First:         
+* _ComparacaoCidades -> CityComparison_    
+* _ComparacaoInstituicao -> InstitutionComparison_    
+* _ComparacaoInstituicaoFinal -> FinalInstitutionComparison_   
+* _ComparacaoResultC -> CityResultComparison_     
+    
+Second:    
+* _ControllerCurso -> CourseController_    
+* _TestControllerCurso -> CourseControllerTest_       
+    
+Third:    
+* _Curso -> Course_    
+* _Instituicao -> Institution_    
+* _TestCurso -> CourseTest_        
+* _TestInstituicao -> InstitutionTest_    
+* _ComparacaoEstado -> StateComparison_    
+* _ComparacaoResult -> StockView_    
+
+Forth:    
+* _Produto -> Product_    
+* _Despesa -> Expense_    
+* _ControleEstoque -> StockController_    
+* _ControleDespesa -> ExpenseController_    
+* _TelaDadosDespesas -> ExpenseDataView_    
+* _TelaDadosProdutos -> ProductDataView_    
+* _TelaDespesas -> ExpenseView_    
+
+**Activities:**    
+
+First to Forth Activity:    
+* Eduardo: First Package    
+* Henrique: Second Package    
+* Matheus: Third Package
+* Omar: Forth Package
+
+Fifth Activity:
+* Eduardo: Second Package
+* Henrique: Forth Package
+* Matheus: Forth Package
+* Omar: Third Package
+
+
+***
+
+
 Stylesheet and design document
 
 
